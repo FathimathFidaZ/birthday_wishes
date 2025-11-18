@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Screen 1 -->
+<div class="screen" id="screen1">
+    <h1>Hi My Dear ❤️</h1>
+    <button onclick="nextScreen(2)">Tap to continue</button>
+</div>
+
+<!-- Screen 2 -->
+<div class="screen hidden" id="screen2">
+    <h1>I made something special for you 💖</h1>
+    <button onclick="nextScreen(3)">Tap again</button>
+</div>
+
+<!-- Screen 3 -->
+<div class="screen hidden" id="screen3">
+    <h1>Wishing you a very Happy Birthday, My Love 🎂❤️</h1>
+    <button onclick="nextScreen(4)">Open Your Surprise</button>
+</div>
+
+<!-- Screen 4 -->
+<div class="screen hidden" id="screen4">
+    <h1>I Love You So Much ❤️</h1>
+    <video id="loveVideo" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
